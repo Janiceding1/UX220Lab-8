@@ -1,1 +1,55 @@
 <!-- rewrite this document with the required content -->
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Tim Berners-Lee</title>
+</head>
+
+<body>
+    <main>
+        <h1>Tim Berners-Lee</h1>
+
+        <a href="https://en.wikipedia.org/wiki/Tim_Berners-Lee">
+            <img src="tim.jpg" 
+                 alt="Portrait of Tim Berners-Lee"
+                 width="250">
+        </a>
+
+        <p>Tim Berners-Lee invented the World Wide Web in 1989.</p>
+
+        <h2>Three Parts of the World Wide Web</h2>
+
+        <dl>
+            <dt>HTML (HyperText Markup Language)</dt>
+            <dd>A markup language used to structure webpages.</dd>
+
+            <dt>HTTP (HyperText Transfer Protocol)</dt>
+            <dd>A protocol used to transfer information between web browsers and servers.</dd>
+
+            <dt>URL (Uniform Resource Locator)</dt>
+            <dd>An address used to identify and locate resources on the web.</dd>
+        </dl>
+    </main>
+
+    <footer>
+        &copy; <x-year></x-year> Janice Ding
+    </footer>
+
+    <script>
+        class Year extends HTMLElement {
+            connectedCallback() {
+                this.innerHTML = new Date().getFullYear();
+            }
+        }
+
+        customElements.define("x-year", Year);
+    </script>
+
+</body>
+
+</html>
